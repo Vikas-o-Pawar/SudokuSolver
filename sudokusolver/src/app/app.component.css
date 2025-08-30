@@ -1,0 +1,133 @@
+#sudokuHeading {
+    text-align: center;
+}
+
+#sudokuHeading > h1 {
+    color: white;
+    font-family: sans-serif;
+    font-size: 2.75rem;
+}
+
+#mainWebSection {
+    display: flex;
+    justify-content: center;
+}
+
+.mainSudokuSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    max-width: 45rem;
+}
+
+.buttonDiv {
+    /* text-align: center; */
+    margin: 1rem 0rem;
+    display: flex;
+    justify-content: space-around;
+}
+
+.buttonDiv > button {
+    border: none;
+    color: white;
+    height: 3rem;
+    width: 6rem;
+    border: 2px solid transparent;
+    box-shadow: none;
+    transition: box-shadow 0.3s ease;
+}
+
+.buttonDiv > button:active {
+    cursor: pointer;
+    /* box-shadow: 0 0 0 3px rgba(10,88,202); */
+    box-shadow: 0 0 0 3px rgb(96, 159, 255);
+
+}
+.resetBtn {
+    margin-right: 2rem;
+}
+
+
+/* main board  */
+#sudokuBoardMiniDiv {
+    width: fit-content;
+    margin: 0 auto;
+}
+
+#cellDiv {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    width: fit-content;
+}
+
+.rowCell {
+    display: block;
+}
+
+.rowCell > input{
+    box-sizing: border-box;
+    height: 8vh;
+    width: 8vh;
+    font-size: 3.45rem;
+    text-align: center;
+    border: 1.5px dotted black
+}
+
+/* corner cells */
+#sudokuCell00 {
+    border-top: 2px solid black;
+    border-left: 2px solid black;
+}
+
+#sudokuCell08 {
+    border-top: 2px solid black;
+    border-right: 2px solid black;
+}
+
+#sudokuCell80 {
+    border-left: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+#sudokuCell88 {
+    border-bottom: 2px solid black;
+    border-right: 2px solid black;
+}
+
+/* border lines */
+
+#sudokuCell01, #sudokuCell02, #sudokuCell03, #sudokuCell04, #sudokuCell05, #sudokuCell06, #sudokuCell07, #sudokuCell08 {
+    border-top: 2px solid black;
+}
+
+#sudokuCell10, #sudokuCell20, #sudokuCell30, #sudokuCell40, #sudokuCell50, #sudokuCell60, #sudokuCell70, #sudokuCell80, #sudokuCell06, #sudokuCell16, #sudokuCell26, #sudokuCell36, #sudokuCell46, #sudokuCell56, #sudokuCell66, #sudokuCell76, #sudokuCell86 {
+    border-left: 2px solid black;
+}
+
+#sudokuCell18, #sudokuCell28, #sudokuCell38, #sudokuCell48, #sudokuCell58, #sudokuCell68, #sudokuCell78, #sudokuCell88, #sudokuCell02, #sudokuCell12, #sudokuCell22, #sudokuCell32, #sudokuCell42, #sudokuCell52, #sudokuCell62, #sudokuCell72, #sudokuCell82 {
+    border-right: 2px solid black;
+}
+
+#sudokuCell81, #sudokuCell82, #sudokuCell83, #sudokuCell84, #sudokuCell85, #sudokuCell86, #sudokuCell87, #sudokuCell88, #sudokuCell20, #sudokuCell21, #sudokuCell22, #sudokuCell23, #sudokuCell24, #sudokuCell25, #sudokuCell26, #sudokuCell27, #sudokuCell28, #sudokuCell50, #sudokuCell51, #sudokuCell52,#sudokuCell53, #sudokuCell54, #sudokuCell55, #sudokuCell56, #sudokuCell57, #sudokuCell58, #sudokuCell56, #sudokuCell57, #sudokuCell58 {
+    border-bottom: 2px solid black;
+}
+
+@media screen and (max-width: 500px) {
+    .rowCell > input {
+        height: 8vh;
+        width: 4.9vh;
+        font-weight: 100;
+    }
+
+    .buttonDiv {
+        display: flex;
+    }
+}
+
+@media screen and (max-width: 350px) {  
+    .rowCell > input {
+        height: 9vh;
+        width: 3.7vh;
+        font-weight: 100;
+    }
+}

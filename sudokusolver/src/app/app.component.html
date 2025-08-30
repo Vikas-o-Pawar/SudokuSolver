@@ -1,0 +1,38 @@
+<app-my-navbar></app-my-navbar>
+<section id="mainWebSection">
+
+  <section class="mainSudokuSection">
+
+    <div id="sudokuHeading">
+      <h1>Sudoku Solver!</h1>
+    </div>
+
+    <div id="SudokuBoardDiv">
+
+      <div id="sudokuBoardMiniDiv">
+        <div id="cellDiv" *ngFor="let row of emptyBoard; let i = index">
+          <div class="rowCell" *ngFor="let cell of emptyBoard; let j = index">
+            <input type="text"
+             maxlength="1" autocomplete="off"
+             id="sudokuCell{{i}}{{j}}"
+             name="cell{{i}}{{j}}"
+             [(ngModel)]="emptyBoard[i][j]"
+             [ngModelOptions]="{standalone: true}"
+             />
+          </div>
+        </div>
+      </div>      
+    </div>
+
+    <div class="buttonDiv">
+      <button class="btn btn-primary resetBtn" (click)="resetSudoku()">Reset</button>
+
+      <button class="btn btn-primary" (click)="solveBoard()">Solve</button>
+
+      <button class="btn btn-primary" (click)="autoFillBoard()">Auto-fill</button>
+
+    </div>
+
+  </section>
+</section> 
+
